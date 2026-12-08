@@ -1,2 +1,5 @@
 # NXP NFC probes platform properties it does not need.
 dontaudit hal_nfc_default system_prop:file { getattr open read map };
+
+# YAAP's sm8650 sepolicy_vndr lacks vendor_nfc_prop.
+set_prop(hal_nfc, vendor_nfc_prop)
