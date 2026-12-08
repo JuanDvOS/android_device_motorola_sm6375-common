@@ -299,6 +299,7 @@ PRODUCT_PACKAGES += \
     libbase_shim
 
 # Soong namespaces
+PRODUCT_SOURCE_ROOT_DIRS += -prebuilts/misc/protobuf_vendorcompat
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH) \
     hardware/lineage/compat \
